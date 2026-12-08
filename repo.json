@@ -1,0 +1,13 @@
+{
+  "name": "snoozey-scout",
+  "description": "Claude skill: find Reels that beat their own account's normal, name the hook formula and build a swipe file.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "instagram",
+    "reels",
+    "hooks",
+    "competitor-research",
+    "content-research"
+  ]
+}
